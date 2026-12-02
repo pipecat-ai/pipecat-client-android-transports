@@ -58,6 +58,9 @@ No changes.
 
 ## gemini-live-websocket-transport
 
+Deprecated: this transport has been removed from this repository, and 1.2.2 is its final
+release.
+
 ### 1.2.2 (2026-10-08)
 
 No changes.
@@ -93,6 +96,9 @@ No changes.
   publishing updates
 
 ## openai-realtime-webrtc-transport
+
+Deprecated: this transport has been removed from this repository, and 1.2.2 is its final
+release.
 
 ### 1.2.2 (2026-10-08)
 
