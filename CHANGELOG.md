@@ -2,7 +2,7 @@
 
 ## daily-transport
 
-### 1.3.0 (unreleased)
+### 1.3.0
 
 - Updated Pipecat client dependency from 1.2.0 to 1.3.0
 - Updated Daily client from 0.39.1 to 0.42.0
