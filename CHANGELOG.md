@@ -2,6 +2,10 @@
 
 ## daily-transport
 
+### 1.2.3 (unreleased)
+
+- Updated Daily client to 0.42.0
+
 ### 1.2.2 (2026-10-08)
 
 No changes.
