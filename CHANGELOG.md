@@ -2,9 +2,10 @@
 
 ## daily-transport
 
-### 1.2.3 (unreleased)
+### 1.3.0 (unreleased)
 
-- Updated Daily client to 0.42.0
+- Updated Pipecat client dependency from 1.2.0 to 1.3.0
+- Updated Daily client from 0.39.1 to 0.42.0
 
 ### 1.2.2 (2026-10-08)
 
@@ -27,6 +28,10 @@ No changes.
   DSL, and explicit `singleVariant("release")` publishing config
 
 ## small-webrtc-transport
+
+### 1.3.0 (unreleased)
+
+- Updated Pipecat client dependency from 1.2.0 to 1.3.0
 
 ### 1.2.2 (2026-10-08)
 
