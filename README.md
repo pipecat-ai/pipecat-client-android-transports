@@ -48,90 +48,6 @@ Many `PipecatClient` APIs return a `Future`, which can give callbacks, or be awa
 using Kotlin Coroutines (`client.startBotAndConnect().await()`).
 
 
-## Gemini Live Websocket Transport
-
-Add the following dependency to your `build.gradle` file:
-
-```
-implementation "ai.pipecat:gemini-live-websocket-transport:1.2.2"
-```
-
-Instantiate from your code:
-
-```kotlin
-val callbacks = object : PipecatEventCallbacks() {
-
-    override fun onBackendError(message: String) {
-        Log.e(TAG, "Error from backend: $message")
-    }
-
-    // ...
-}
-
-val options = PipecatClientOptions(callbacks = callbacks)
-
-val client: PipecatClientGeminiLiveWebsocket =
-    PipecatClient(GeminiLiveWebsocketTransport(context), options)
-
-client.connect(
-    GeminiServiceOptions.withDefaults(
-        apiKey = "<your Gemini API key>",
-        voice = "Puck",
-        initialUserMessage = "How tall is the Eiffel Tower?"
-    )
-).withCallback {
-    // ...
-}
-```
-
-
-## OpenAI Realtime WebRTC Transport
-
-Add the following dependency to your `build.gradle` file:
-
-```
-implementation "ai.pipecat:openai-realtime-webrtc-transport:1.2.2"
-```
-
-Instantiate from your code:
-
-```kotlin
-val callbacks = object : PipecatEventCallbacks() {
-
-    override fun onBackendError(message: String) {
-        Log.e(TAG, "Error from backend: $message")
-    }
-
-    // ...
-}
-
-val options = PipecatClientOptions(callbacks = callbacks)
-
-val client: PipecatClientOpenAIRealtimeWebRTC =
-    PipecatClient(OpenAIRealtimeWebRTCTransport(context), options)
-
-client.connect(
-    OpenAIServiceOptions(
-        apiKey = "<your OpenAI API key>",
-        sessionConfig = OpenAIRealtimeSessionConfig(
-            voice = "marin",
-            turnDetection = Value.Object("type" to Value.Str("semantic_vad")),
-            inputAudioNoiseReduction = Value.Object("type" to Value.Str("near_field")),
-            inputAudioTranscription = Value.Object("model" to Value.Str("whisper-1"))
-        ),
-        initialMessages = listOf(
-            LLMContextMessage(
-                role = LLMContextMessage.Role.User,
-                content = "How tall is the Eiffel Tower?"
-            )
-        )
-    )
-).withCallback {
-    // ...
-}
-```
-
-
 ## Small WebRTC Transport
 
 Add the following dependency to your `build.gradle` file:
@@ -179,12 +95,12 @@ runners may ignore these fields or accept different ones.
 
 This project is licensed under the [BSD 2-Clause License](LICENSE).
 
-The OpenAI Realtime WebRTC and Small WebRTC transports include a prebuilt copy of
+The Small WebRTC transport includes a prebuilt copy of
 [libwebrtc](https://webrtc.googlesource.com/src/), which is distributed under the BSD
 3-Clause License and bundles a number of third-party libraries under their own
 permissive licenses. See [libs/webrtc/LICENSE.md](libs/webrtc/LICENSE.md) for the full
 license texts, and [libs/webrtc/PATENTS](libs/webrtc/PATENTS) for the WebRTC patent grant.
 
-If your app uses either of these transports, these notices apply to your app too, and
-should be included with its other open source license notices. They are also packaged
-in the AAR under `META-INF/<artifactId>/libwebrtc/`.
+If your app uses this transport, these notices apply to your app too, and should be
+included with its other open source license notices. They are also packaged in the AAR
+under `META-INF/small-webrtc-transport/libwebrtc/`.

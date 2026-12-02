@@ -42,12 +42,6 @@ jobs:
       - name: Generate Maven repo for Daily transport
         run: ./gradlew :pipecat-client-android-daily:publishAllPublicationsToPipecatLocalRepoRepository
 
-      - name: Generate Maven repo for Gemini transport
-        run: ./gradlew :pipecat-client-android-gemini-live-websocket:publishAllPublicationsToPipecatLocalRepoRepository
-
-      - name: Generate Maven repo for OpenAI transport
-        run: ./gradlew :pipecat-client-android-openai-realtime-webrtc:publishAllPublicationsToPipecatLocalRepoRepository
-
       - name: Generate Maven repo for Small WebRTC transport
         run: ./gradlew :pipecat-client-android-small-webrtc-transport:publishAllPublicationsToPipecatLocalRepoRepository
 
