@@ -13,7 +13,7 @@ The following RTVI transports are available in this repository:
 Add the following dependency to your `build.gradle` file:
 
 ```
-implementation "ai.pipecat:daily-transport:1.2.2"
+implementation "ai.pipecat:daily-transport:1.3.0"
 ```
 
 Instantiate from your code:
@@ -137,7 +137,7 @@ client.connect(
 Add the following dependency to your `build.gradle` file:
 
 ```
-implementation "ai.pipecat:small-webrtc-transport:1.2.2"
+implementation "ai.pipecat:small-webrtc-transport:1.3.0"
 ```
 
 Instantiate from your code:
