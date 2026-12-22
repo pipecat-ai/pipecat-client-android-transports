@@ -1,21 +1,38 @@
-# Changelog
+# 1.3.0 — 2026-12-02
 
-## daily-transport
-
-### 1.3.0
+### daily-transport
 
 - Updated Pipecat client dependency from 1.2.0 to 1.3.0
 - Updated Daily client from 0.39.1 to 0.42.0
 
-### 1.2.2 (2026-10-08)
+### small-webrtc-transport
 
-No changes.
+- Updated Pipecat client dependency from 1.2.0 to 1.3.0
 
-### 1.2.1 (2026-08-03)
+### Removed
+
+- ⚠️ `gemini-live-websocket-transport` and `openai-realtime-webrtc-transport`, which were deprecated, are removed from
+  this repository: 1.2.2 is their final release.
+
+# 1.2.2 — 2026-10-08
+
+### small-webrtc-transport
+
+- Added libwebrtc license details.
+
+### openai-realtime-webrtc-transport
+
+- Added libwebrtc license details.
+
+# 1.2.1 — 2026-08-03
+
+### daily-transport
 
 - Updated Daily client to 0.39.1
 
-### 1.2.0 (2026-07-17)
+# 1.2.0 — 2026-07-17
+
+### daily-transport
 
 - Updated Pipecat client dependency from 1.1.0 to 1.2.0
 - Updated Daily Android client from 0.35.0 to 0.38.1
@@ -27,21 +44,7 @@ No changes.
   core-ktx 1.13.1 → 1.17.0, Dokka 2.1.0, migration to the new `kotlin { compilerOptions }`
   DSL, and explicit `singleVariant("release")` publishing config
 
-## small-webrtc-transport
-
-### 1.3.0 (unreleased)
-
-- Updated Pipecat client dependency from 1.2.0 to 1.3.0
-
-### 1.2.2 (2026-10-08)
-
-- Added libwebrtc license details.
-
-### 1.2.1 (2026-08-03)
-
-No changes.
-
-### 1.2.0 (2026-07-17)
+### small-webrtc-transport
 
 - Added trickle ICE support: local ICE candidates are gathered and sent to the server in
   ~200 ms batches via HTTP PATCH
@@ -56,20 +59,7 @@ No changes.
 - Updated Pipecat client dependency from 1.1.0 to 1.2.0, plus the same toolchain updates
   as daily-transport
 
-## gemini-live-websocket-transport
-
-Deprecated: this transport has been removed from this repository, and 1.2.2 is its final
-release.
-
-### 1.2.2 (2026-10-08)
-
-No changes.
-
-### 1.2.1 (2026-08-03)
-
-No changes.
-
-### 1.2.0 (2026-07-17)
+### gemini-live-websocket-transport
 
 - Migrated to the Pipecat Client 1.x transport API: the transport is now
   `Transport<GeminiServiceOptions>` with a new serializable `GeminiServiceOptions`
@@ -95,20 +85,7 @@ No changes.
 - Toolchain: JVM target raised from 1.8 to 11, plus the shared Kotlin/serialization/
   publishing updates
 
-## openai-realtime-webrtc-transport
-
-Deprecated: this transport has been removed from this repository, and 1.2.2 is its final
-release.
-
-### 1.2.2 (2026-10-08)
-
-- Added libwebrtc license details.
-
-### 1.2.1 (2026-08-03)
-
-No changes.
-
-### 1.2.0 (2026-07-17)
+### openai-realtime-webrtc-transport
 
 - Migrated to the Pipecat Client 1.x transport API: now `Transport<OpenAIServiceOptions>`
   with a new serializable `OpenAIServiceOptions` type (`apiKey`, `sessionConfig`, `model`,

@@ -12,9 +12,11 @@ The following RTVI transports are available in this repository:
 
 Add the following dependency to your `build.gradle` file:
 
+<!-- x-release-please-start-version -->
 ```
 implementation "ai.pipecat:daily-transport:1.3.0"
 ```
+<!-- x-release-please-end -->
 
 Instantiate from your code:
 
@@ -52,9 +54,11 @@ using Kotlin Coroutines (`client.startBotAndConnect().await()`).
 
 Add the following dependency to your `build.gradle` file:
 
+<!-- x-release-please-start-version -->
 ```
 implementation "ai.pipecat:small-webrtc-transport:1.3.0"
 ```
+<!-- x-release-please-end -->
 
 Instantiate from your code:
 
