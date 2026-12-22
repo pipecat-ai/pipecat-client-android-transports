@@ -7,6 +7,7 @@ on:
   pull_request:
     branches:
       - "**"
+  # Release Please and Follow Client run it on the pull requests they open, which don't start workflows.
   workflow_dispatch:
     inputs:
       sdk_git_ref:
@@ -17,7 +18,22 @@ concurrency:
   group: build-android-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
+  version:
+    name: "Version"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.sdk_git_ref || github.ref }}
+
+      - name: Check the version is the same everywhere
+        run: python3 scripts/release.py check
+
   sdk:
     name: "SDK"
     runs-on: ubuntu-latest
@@ -36,8 +52,8 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Build Daily transport
-        run: ./gradlew :pipecat-client-android-daily:assembleRelease
+      - name: Build the transports
+        run: ./gradlew assembleRelease
 
       - name: Generate Maven repo for Daily transport
         run: ./gradlew :pipecat-client-android-daily:publishAllPublicationsToPipecatLocalRepoRepository
