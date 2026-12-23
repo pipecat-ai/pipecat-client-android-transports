@@ -14,7 +14,7 @@ Add the following dependency to your `build.gradle` file:
 
 <!-- x-release-please-start-version -->
 ```
-implementation "ai.pipecat:daily-transport:1.3.0"
+implementation "ai.pipecat:daily-transport:1.4.0"
 ```
 <!-- x-release-please-end -->
 
@@ -56,7 +56,7 @@ Add the following dependency to your `build.gradle` file:
 
 <!-- x-release-please-start-version -->
 ```
-implementation "ai.pipecat:small-webrtc-transport:1.3.0"
+implementation "ai.pipecat:small-webrtc-transport:1.4.0"
 ```
 <!-- x-release-please-end -->
 
