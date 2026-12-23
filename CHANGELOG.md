@@ -1,3 +1,9 @@
+# Unreleased
+
+### Fixed
+
+- The transports are published with their sources again, which 1.2.0 to 1.3.0 left out, so Android Studio shows their code and documentation.
+
 # 1.3.0 — 2026-12-02
 
 ### daily-transport
