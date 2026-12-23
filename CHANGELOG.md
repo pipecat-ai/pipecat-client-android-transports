@@ -1,5 +1,9 @@
 # Unreleased
 
+### Changed
+
+- Updated the `ai.pipecat:client` dependency to [1.4.0](https://github.com/pipecat-ai/pipecat-client-android/blob/main/CHANGELOG.md#140--2026-12-23).
+
 ### Fixed
 
 - The transports are published with their sources again, which 1.2.0 to 1.3.0 left out, so Android Studio shows their code and documentation.
